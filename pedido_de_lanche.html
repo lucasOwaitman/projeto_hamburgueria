@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedidos de Lanches</title>
+    <style>
+        body{
+            background-color: rgba(128, 128, 128, 0.63);
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Peça seu Lanche</h1>
+    <p><img src="lanches.png" alt="" width="500"></p><br>
+
+    <form action="" method="post">
+        <label>Nome:</label>
+        <input id="txtNome" name="txtNome" type="text"
+        placeholder="Seu Nome" required><br></label>
+
+         <label>Tamanho do Lanche:</label>
+         <select>
+            <option value="" disabled selected>Selecione...</option>
+            <option>Pequeno</option>
+            <option>Médio</option>
+            <option>Grande</option>
+        </select><br>
+        <label>Quantidade:</label>
+        <input id="txtQuantidade" name="txtQuantidade" type="number"
+        placeholder="1" required min="0"><br><br>
+
+        <fieldset>
+        <legend>Tipo de Pão (Seleciona 1)</legend>
+        <input type="radio">
+        <label>Frânces</label><br>
+        <input type="radio">
+        <label>Brioche</label><br>
+        <input type="radio">
+        <label>Integral</label><br>
+        </fieldset>
+
+        <label>Observações: </label>
+        <textarea rows="5", cols="30" maxlength="300"></textarea><br>
+        <input type="submit" value="Finalizar Pedido">
+
+              
+    </form>
+    
+
+    
+</body>
+</html>

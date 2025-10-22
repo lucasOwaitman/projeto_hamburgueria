@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesquisa</title>
+    <style>
+        body{
+            background-color: rgba(128, 128, 128, 0.63);
+        }
+
+    </style>
+    
+</head>
+<body>
+    <h1> Pesquisa de Satisfação</h1>
+    <p><img src="pesquisa.png"></p><br>
+
+    <text>Nome:</text>
+    <label></label>
+    <input id="txtNome" name="txtNome" type="text"
+            placeholder="" required><br><br>
+
+    <fieldset>
+            <legend>Nivel de Satisfação (Selecione 1)</legend>
+            <input type="radio" id="satisfacao1" name="satisfacao" value="pessimo" required>
+            <label for="satisfacao1">Péssimo 😒</label><br>
+            <input type="radio" id="satisfacao2" name="satisfacao" value="ruim">
+            <label for="satisfacao2">Ruim 😪</label><br>
+            <input type="radio" id="satisfacao3" name="satisfacao" value="regular">
+            <label for="satisfacao3">Regular 😶</label><br>
+            <input type="radio" id="satisfacao4" name="satisfacao" value="bom">
+            <label for="satisfacao4">Bom 😀</label><br>
+            <input type="radio" id="satisfacao5" name="satisfacao" value="otimo">
+            <label for="satisfacao5">Ótimo 😁</label><br>
+        </fieldset>
+        <br>
+
+
+    <label>Comentários:</label>
+    <textarea rows="5", cols="30" maxlength="300"></textarea><br>
+     <input type="submit" value="Enviar">
+     <input type="submit" value="Limpar">
+    
+    
+</body>
+</html>
